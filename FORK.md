@@ -35,7 +35,7 @@ and none of it reaches a project that installs this fork.
 
 | Tag | Date | What changed |
 |---|---|---|
-| To come: `v1.18.0-int.1` | | First tag of `integration` |
+| `v1.18.0-int.1` | 2026-12-21 | First tag of `integration`: upstream `master` (`2b148a3`: release 1.18.0, then #185 and #189) with #193, the component hashes a Minecraft 26.4 click sends |
 
 ## Working Here
 
